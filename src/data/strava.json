@@ -1,17 +1,17 @@
 {
   "year": 2026,
   "ytd": {
-    "rides": 149,
-    "distanceKm": 3305.3,
-    "elevationM": 45013,
-    "movingTimeH": 139
+    "rides": 150,
+    "distanceKm": 3326.3,
+    "elevationM": 45208,
+    "movingTimeH": 140
   },
   "latestActivity": {
-    "id": 21176283097,
-    "name": "MyWhoosh - Anaerobic Capacity 1min & 2min",
+    "id": 21201027477,
+    "name": "MyWhoosh - Tour de Corse",
     "sportType": "VirtualRide",
-    "distanceKm": 26.7,
-    "elevationM": 70,
-    "startDate": "2026-11-30T11:56:32Z"
+    "distanceKm": 21,
+    "elevationM": 195,
+    "startDate": "2026-12-02T11:31:15Z"
   }
 }
