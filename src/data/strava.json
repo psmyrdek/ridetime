@@ -1,17 +1,17 @@
 {
   "year": 2026,
   "ytd": {
-    "rides": 150,
-    "distanceKm": 3326.3,
-    "elevationM": 45208,
-    "movingTimeH": 140
+    "rides": 151,
+    "distanceKm": 3355.3,
+    "elevationM": 45338,
+    "movingTimeH": 141
   },
   "latestActivity": {
-    "id": 21201027477,
-    "name": "MyWhoosh - Tour de Corse",
+    "id": 21258722110,
+    "name": "MyWhoosh - Mitochondria #1",
     "sportType": "VirtualRide",
-    "distanceKm": 21,
-    "elevationM": 195,
-    "startDate": "2026-12-02T11:31:15Z"
+    "distanceKm": 29.1,
+    "elevationM": 130,
+    "startDate": "2026-12-07T09:27:00Z"
   }
 }
