@@ -1,17 +1,17 @@
 {
   "year": 2026,
   "ytd": {
-    "rides": 151,
-    "distanceKm": 3355.3,
-    "elevationM": 45338,
-    "movingTimeH": 141
+    "rides": 152,
+    "distanceKm": 3376.4,
+    "elevationM": 45980,
+    "movingTimeH": 142
   },
   "latestActivity": {
-    "id": 21258722110,
-    "name": "MyWhoosh - Mitochondria #1",
+    "id": 21296383083,
+    "name": "MyWhoosh - Col du Galibier",
     "sportType": "VirtualRide",
-    "distanceKm": 29.1,
-    "elevationM": 130,
-    "startDate": "2026-12-07T09:27:00Z"
+    "distanceKm": 21.1,
+    "elevationM": 642,
+    "startDate": "2026-12-10T11:02:49Z"
   }
 }
