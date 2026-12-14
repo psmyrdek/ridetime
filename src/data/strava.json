@@ -1,17 +1,17 @@
 {
   "year": 2026,
   "ytd": {
-    "rides": 152,
-    "distanceKm": 3376.4,
-    "elevationM": 45980,
-    "movingTimeH": 142
+    "rides": 153,
+    "distanceKm": 3391.4,
+    "elevationM": 46340,
+    "movingTimeH": 143
   },
   "latestActivity": {
-    "id": 21296383083,
-    "name": "MyWhoosh - Col du Galibier",
+    "id": 21340091517,
+    "name": "MyWhoosh - Changing Landscapes",
     "sportType": "VirtualRide",
-    "distanceKm": 21.1,
-    "elevationM": 642,
-    "startDate": "2026-12-10T11:02:49Z"
+    "distanceKm": 15,
+    "elevationM": 360,
+    "startDate": "2026-12-14T09:01:15Z"
   }
 }
