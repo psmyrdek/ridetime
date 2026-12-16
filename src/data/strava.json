@@ -1,17 +1,17 @@
 {
   "year": 2026,
   "ytd": {
-    "rides": 153,
-    "distanceKm": 3391.4,
-    "elevationM": 46340,
-    "movingTimeH": 143
+    "rides": 154,
+    "distanceKm": 3414.6,
+    "elevationM": 46818,
+    "movingTimeH": 144
   },
   "latestActivity": {
-    "id": 21340091517,
-    "name": "MyWhoosh - Changing Landscapes",
+    "id": 21366811820,
+    "name": "You can just build things",
     "sportType": "VirtualRide",
-    "distanceKm": 15,
-    "elevationM": 360,
-    "startDate": "2026-12-14T09:01:15Z"
+    "distanceKm": 23.1,
+    "elevationM": 478,
+    "startDate": "2026-12-16T13:39:27Z"
   }
 }
