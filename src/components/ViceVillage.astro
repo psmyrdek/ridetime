@@ -1,0 +1,65 @@
+---
+import { Image, getImage } from 'astro:assets';
+import climb from '../assets/images/vice-village-climb.jpg';
+import mtb from '../assets/images/vice-village-mtb.jpg';
+import ridePoster from '../assets/images/vice-village-ride-poster.jpg';
+
+const LINK_GAME = 'https://vicevillage.pl/';
+const poster = await getImage({ src: ridePoster, width: 854, format: 'webp' });
+---
+
+<section id="vice-village" class="mx-auto max-w-7xl px-4 sm:px-6">
+  <div class="relative overflow-hidden rounded-3xl bg-ridetime-surface p-6 ring-1 ring-white/10 sm:p-10">
+    <div class="absolute -top-24 -left-24 size-72 rounded-full bg-emerald-400/15 blur-3xl" aria-hidden="true"></div>
+    <div class="relative flex flex-wrap items-end justify-between gap-6">
+      <div class="max-w-2xl">
+        <h2 class="font-main text-3xl text-white sm:text-4xl">Beskidy na rowerze, bez wychodzenia z domu</h2>
+        <p class="mt-4 text-lg leading-relaxed text-slate-300">
+          W Vice Village pojeździsz po prawdziwych drogach wokół Jeziora Żywieckiego. Zdobądź legendarne przełęcze,
+          jak Przegibek i Kocierz, a gdy za oknem leje, podepnij trenażer i zrób trening na tych samych podjazdach.
+        </p>
+      </div>
+      <a
+        href={LINK_GAME}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="rounded-full bg-emerald-300 px-5 py-2.5 text-sm font-semibold text-ridetime-dark transition hover:bg-white">
+        Wsiadaj na rower
+      </a>
+    </div>
+
+    <a
+      href={LINK_GAME}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Zagraj w Vice Village"
+      class="relative mt-8 grid grid-cols-2 gap-2 overflow-hidden rounded-2xl lg:grid-cols-3">
+      <Image
+        src={climb}
+        alt="Kolarz szosowy na leśnym podjeździe w Vice Village"
+        widths={[640, 960, 1440]}
+        sizes="(min-width: 1024px) 800px, 100vw"
+        class="col-span-2 aspect-video size-full object-cover lg:row-span-2"
+        loading="lazy"
+      />
+      <Image
+        src={mtb}
+        alt="Rowerzysta MTB na szutrowym szlaku w Beskidach"
+        widths={[480, 800]}
+        sizes="(min-width: 1024px) 400px, 50vw"
+        class="aspect-video size-full object-cover"
+        loading="lazy"
+      />
+      <video
+        class="aspect-video size-full object-cover"
+        src="/video/vice-village-ride.mp4"
+        poster={poster.src}
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+        aria-label="Przejazd rowerem przez wieś, widok zza kierownicy"></video>
+    </a>
+  </div>
+</section>
