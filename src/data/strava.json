@@ -1,17 +1,17 @@
 {
   "year": 2026,
   "ytd": {
-    "rides": 154,
-    "distanceKm": 3414.6,
-    "elevationM": 46818,
-    "movingTimeH": 144
+    "rides": 155,
+    "distanceKm": 3426.1,
+    "elevationM": 47099,
+    "movingTimeH": 145
   },
   "latestActivity": {
-    "id": 21470851867,
-    "name": "Poranny spacer",
-    "sportType": "Walk",
-    "distanceKm": 2.3,
-    "elevationM": 18,
-    "startDate": "2026-12-26T09:34:16Z"
+    "id": 21472343146,
+    "name": "Fuck Covid",
+    "sportType": "Ride",
+    "distanceKm": 11.6,
+    "elevationM": 281,
+    "startDate": "2026-12-26T10:59:24Z"
   }
 }
