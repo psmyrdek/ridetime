@@ -1,10 +1,10 @@
 {
-  "year": 2026,
+  "year": 2027,
   "ytd": {
-    "rides": 155,
-    "distanceKm": 3426.1,
-    "elevationM": 47099,
-    "movingTimeH": 145
+    "rides": 0,
+    "distanceKm": 0,
+    "elevationM": 0,
+    "movingTimeH": 0
   },
   "latestActivity": {
     "id": 21526216234,
